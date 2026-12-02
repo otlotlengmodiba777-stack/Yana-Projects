@@ -1,0 +1,12 @@
+.panel-img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;           /* Keeps the image's natural aspect ratio (no cropping) */
+  max-height: 220px;      /* Prevents tall images from taking over the screen */
+  object-fit: cover;      /* Fills the box cleanly if max-height is hit */
+  object-position: center;/* Anchors the crop to the center instead of a corner */
+  border-radius: 6px;
+  margin: 0.75rem 0;
+  transform: none;        /* Removes the zoom-in effect */
+}
